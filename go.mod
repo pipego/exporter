@@ -1,11 +1,11 @@
 module github.com/pipego/exporter
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/shirou/gopsutil/v3 v3.23.7
 	github.com/stretchr/testify v1.8.4
-	golang.org/x/text v0.12.0
+	golang.org/x/text v0.39.0
 	gopkg.in/alecthomas/kingpin.v2 v2.2.6
 )
 
